@@ -8,3 +8,9 @@ When frontend sends to the backend, the backend expects a numeric type to indica
 ## type 2
 
 ## type 3
+
+## type 4
+
+## type 5
+
+## type 6
